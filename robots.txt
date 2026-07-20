@@ -1,0 +1,4 @@
+# ★幹部レビュー中のため全面的に検索避け。
+# 一般公開するときは、このファイルを削除し、各HTMLの <meta name="robots"> も外すこと。
+User-agent: *
+Disallow: /

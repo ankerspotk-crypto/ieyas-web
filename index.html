@@ -1,0 +1,870 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ラウンジいえやす｜名古屋・錦の会員制ラウンジ</title>
+<meta name="description" content="名古屋・錦の会員制ラウンジ「いえやす」。落ち着いて話せる2階、カラオケと貸切の5階。接待・商談・会食に。席料13,000円・年会費10,000円。名古屋市中区錦3-9-15 サンロード錦ビル。">
+<meta name="theme-color" content="#0b0a09">
+<meta name="robots" content="noindex,nofollow">
+<!-- ★★★ 幹部レビュー用の検索避け。一般公開するときは、この robots 行を削除し、robots.txt も消すこと ★★★ -->
+
+<link rel="canonical" href="https://example.com/">
+<!-- ★要確認：canonical / og:url は独自ドメインが決まったら差し替え -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ラウンジいえやす">
+<meta property="og:title" content="ラウンジいえやす｜名古屋・錦の会員制ラウンジ">
+<meta property="og:description" content="名古屋・錦の会員制ラウンジ。落ち着いて話せる2階、カラオケと貸切の5階。接待・商談・会食に。">
+<meta property="og:locale" content="ja_JP">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='48' fill='%230b0a09'/%3E%3Cg fill='%23c9a45c'%3E%3Cg%3E%3Cpath d='M50 50C46 40 34 38 30 30C26 22 34 14 42 18C47 20 50 26 50 33C50 26 53 20 58 18C66 14 74 22 70 30C66 38 54 40 50 50Z'/%3E%3C/g%3E%3Cg transform='rotate(120 50 50)'%3E%3Cpath d='M50 50C46 40 34 38 30 30C26 22 34 14 42 18C47 20 50 26 50 33C50 26 53 20 58 18C66 14 74 22 70 30C66 38 54 40 50 50Z'/%3E%3C/g%3E%3Cg transform='rotate(240 50 50)'%3E%3Cpath d='M50 50C46 40 34 38 30 30C26 22 34 14 42 18C47 20 50 26 50 33C50 26 53 20 58 18C66 14 74 22 70 30C66 38 54 40 50 50Z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E">
+
+<script>document.documentElement.className+=' js';</script>
+<style>
+/* ============================================================
+   ラウンジいえやす — 公式サイト
+   和モダン：漆黒 × 金 × 朱。写真素材ゼロ、CSS/SVG のみで構成。
+   写真が用意でき次第 .ph（プレースホルダ枠）に差し込めるようにしてある。
+   ============================================================ */
+:root{
+  --bg:#0b0a09; --bg2:#100e0c; --panel:#15120f; --panel2:#1c1815;
+  --gold:#c9a45c; --gold-lt:#e6d2a8; --gold-dk:#8c6d30;
+  --shu:#a33b32;            /* 朱：差し色。使いすぎない */
+  --text:#ece7dd; --muted:#9c9488; --muted2:#6b645b;
+  --line:rgba(201,164,92,.20); --line2:rgba(255,255,255,.06);
+  --mincho:"Yu Mincho","YuMincho","Hiragino Mincho ProN","Noto Serif JP","Times New Roman",serif;
+  --gothic:"Hiragino Sans","Yu Gothic",YuGothic,"Noto Sans JP",system-ui,-apple-system,sans-serif;
+  --maxw:1100px;
+  --pad:26px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  background:var(--bg);color:var(--text);font-family:var(--gothic);
+  font-size:15px;line-height:1.95;letter-spacing:.02em;
+  -webkit-font-smoothing:antialiased;overflow-x:hidden;
+}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 var(--pad)}
+.mincho{font-family:var(--mincho)}
+
+/* 和紙テクスチャ（SVGノイズ）— 全面に極薄で敷く */
+body::before{
+  content:"";position:fixed;inset:0;z-index:0;pointer-events:none;opacity:.5;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23n)' opacity='.045'/%3E%3C/svg%3E");
+}
+main,header,footer{position:relative;z-index:1}
+
+/* ---- 共通パーツ ---- */
+.eyebrow{
+  font-size:11px;letter-spacing:.44em;color:var(--gold);
+  font-weight:600;font-family:var(--gothic);
+}
+.kinpaku{  /* 箔押し風のグラデ文字 */
+  background:linear-gradient(150deg,#8c6d30 0%,#e6d2a8 38%,#c9a45c 55%,#f2e6c9 70%,#8c6d30 100%);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.rule{display:flex;align-items:center;gap:16px;color:var(--gold)}
+.rule::before,.rule::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,transparent,var(--line),transparent)}
+.aoi{width:1em;height:1em;display:inline-block;vertical-align:-.12em;color:var(--gold)}
+.tate{ /* 縦書き */
+  writing-mode:vertical-rl;text-orientation:mixed;
+  font-family:var(--mincho);letter-spacing:.28em;
+}
+
+/* セクション見出し */
+section{padding:104px 0;position:relative}
+.sec-head{margin-bottom:52px}
+.sec-head .eyebrow{display:block;margin-bottom:16px}
+.sec-head h2{
+  font-family:var(--mincho);font-weight:500;
+  font-size:clamp(28px,5.2vw,42px);line-height:1.45;letter-spacing:.1em;
+}
+.sec-head p{color:var(--muted);margin-top:20px;max-width:640px;font-size:14.5px}
+
+/* ボタン */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:11px;
+  padding:16px 32px;border:1px solid var(--gold);color:var(--gold-lt);
+  font-size:12.5px;letter-spacing:.2em;cursor:pointer;background:none;
+  font-family:var(--gothic);transition:.28s;white-space:nowrap;
+}
+.btn:hover{background:rgba(201,164,92,.1)}
+.btn.solid{
+  background:linear-gradient(160deg,#d9bb70,#c09540);
+  color:#17110a;border-color:#7d5f27;font-weight:700;letter-spacing:.16em;
+}
+.btn.solid:hover{filter:brightness(1.09)}
+
+/* ============================================================ header */
+header{
+  position:fixed;top:0;left:0;right:0;z-index:50;
+  transition:background .4s,border-color .4s,backdrop-filter .4s;
+  border-bottom:1px solid transparent;
+}
+header.on{background:rgba(9,8,7,.9);backdrop-filter:blur(14px);border-bottom-color:var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:76px}
+.brand{display:flex;align-items:center;gap:12px}
+.brand svg{width:32px;height:32px;color:var(--gold);flex:none}
+.brand .nm{font-family:var(--mincho);font-size:20px;letter-spacing:.18em;line-height:1.1}
+.brand .en{display:block;font-family:var(--gothic);font-size:8.5px;letter-spacing:.34em;color:var(--muted);margin-top:3px}
+.menu{display:flex;align-items:center;gap:30px}
+.menu a{font-size:12.5px;letter-spacing:.12em;color:var(--muted);transition:.2s}
+.menu a:hover{color:var(--gold-lt)}
+.menu a.rec{color:var(--gold);border-bottom:1px solid var(--line);padding-bottom:2px}
+.menu .tel{
+  font-family:var(--mincho);font-size:16px;letter-spacing:.06em;color:var(--gold-lt);
+  border:1px solid var(--line);padding:8px 16px;
+}
+.menu .tel:hover{background:rgba(201,164,92,.1);color:var(--gold-lt)}
+.burger{display:none;background:none;border:1px solid var(--line);color:var(--gold);width:44px;height:40px;cursor:pointer;align-items:center;justify-content:center}
+.burger span{display:block;width:18px;height:1px;background:currentColor;position:relative}
+.burger span::before,.burger span::after{content:"";position:absolute;left:0;width:18px;height:1px;background:currentColor;transition:.25s}
+.burger span::before{top:-6px}.burger span::after{top:6px}
+.drawer{
+  position:fixed;inset:0;z-index:49;background:rgba(8,7,6,.97);backdrop-filter:blur(8px);
+  display:none;flex-direction:column;align-items:center;justify-content:center;gap:6px;
+}
+.drawer.open{display:flex}
+.drawer a{font-family:var(--mincho);font-size:20px;letter-spacing:.24em;padding:16px 24px;color:var(--text)}
+.drawer a.rec{color:var(--gold)}
+.drawer .close{position:absolute;top:22px;right:24px;font-size:26px;color:var(--muted);background:none;border:none;cursor:pointer;line-height:1}
+
+/* ============================================================ hero */
+.hero{
+  position:relative;min-height:100svh;display:flex;align-items:center;overflow:hidden;
+  background:
+    radial-gradient(900px 620px at 80% 8%, rgba(163,59,50,.13), transparent 62%),
+    radial-gradient(760px 560px at 6% 92%, rgba(201,164,92,.10), transparent 58%),
+    linear-gradient(180deg,#0d0b0a 0%,#0b0a09 60%,#090807 100%);
+}
+/* 背景の巨大な葵紋 */
+.hero .mon{
+  position:absolute;right:-8%;top:50%;transform:translateY(-50%);
+  width:min(78vh,620px);height:min(78vh,620px);color:var(--gold);
+  opacity:.055;z-index:0;pointer-events:none;
+}
+/* 縦の金線 */
+.hero .vline{position:absolute;top:0;bottom:0;width:1px;background:linear-gradient(180deg,transparent,var(--line),transparent);z-index:0}
+/* ⚠️.wrap と同詳細度なので padding 一括指定で左右が消える。必ず var(--pad) を入れる */
+.hero-in{position:relative;z-index:2;padding:130px var(--pad) 110px;width:100%}
+.hero .tate{
+  position:absolute;right:var(--pad);top:120px;height:min(46vh,340px);
+  font-size:13px;color:var(--muted);letter-spacing:.5em;
+}
+.hero .lead-t{
+  font-family:var(--mincho);font-size:clamp(15px,2.4vw,19px);
+  color:var(--gold-lt);letter-spacing:.3em;margin-bottom:26px;opacity:.9;
+}
+.hero h1{
+  font-family:var(--mincho);font-weight:500;
+  /* 「いえやす」4文字。漢字2文字のときより一回り小さく、字間は広めに取る */
+  font-size:clamp(50px,11.5vw,132px);line-height:1.02;letter-spacing:.1em;
+}
+.hero h1 .en{
+  display:block;font-family:var(--gothic);font-weight:300;
+  font-size:clamp(11px,2.2vw,15px);letter-spacing:.62em;color:var(--gold);
+  margin-top:26px;margin-left:.3em;
+}
+.hero .copy{
+  margin-top:44px;font-family:var(--mincho);
+  font-size:clamp(17px,3.1vw,26px);line-height:2.1;letter-spacing:.14em;
+  max-width:min(560px,86%);
+}
+.hero .meta{
+  margin-top:42px;display:flex;gap:14px 30px;flex-wrap:wrap;
+  color:var(--muted);font-size:11.5px;letter-spacing:.24em;
+}
+.hero .meta span{display:flex;align-items:center;gap:10px}
+.hero .meta i{width:4px;height:4px;background:var(--gold);transform:rotate(45deg);flex:none}
+.hero .acts{margin-top:52px;display:flex;gap:14px;flex-wrap:wrap}
+.cue{position:absolute;bottom:24px;left:50%;transform:translateX(-50%);z-index:2;text-align:center;color:var(--muted2);font-size:9.5px;letter-spacing:.34em}
+.cue .bar{width:1px;height:44px;background:linear-gradient(var(--gold),transparent);margin:10px auto 0;animation:cue 2.4s ease-in-out infinite}
+@keyframes cue{0%,100%{opacity:.25;transform:scaleY(.6)}50%{opacity:1;transform:scaleY(1)}}
+
+/* ============================================================ 記念バー（不要になったら <section class="anniv"> ごと削除） */
+.anniv{padding:0;background:linear-gradient(90deg,rgba(163,59,50,.14),rgba(201,164,92,.10),rgba(163,59,50,.14));border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.anniv .anniv-row{display:flex;align-items:center;justify-content:center;gap:18px;flex-wrap:wrap;padding:22px var(--pad);text-align:center}
+.anniv .n{font-family:var(--mincho);font-size:26px;letter-spacing:.1em}
+.anniv .t{font-size:13px;color:var(--muted);letter-spacing:.14em}
+
+/* ============================================================ concept */
+.concept{background:linear-gradient(180deg,var(--bg),var(--bg2))}
+.concept .grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.concept .txt p{margin-bottom:26px;color:var(--muted);font-size:14.5px;line-height:2.15}
+.concept .txt p.big{
+  font-family:var(--mincho);color:var(--text);font-size:clamp(19px,2.7vw,25px);
+  line-height:2.1;letter-spacing:.1em;margin-bottom:34px;
+}
+/* 写真が来るまでの掛け軸見立て。写真が用意できたら .ph ごと <img> に差し替える */
+.ph{
+  position:relative;aspect-ratio:4/5;border:1px solid var(--line);
+  background:
+    radial-gradient(130% 100% at 34% 10%, rgba(201,164,92,.16), transparent 62%),
+    radial-gradient(90% 70% at 78% 96%, rgba(163,59,50,.10), transparent 60%),
+    linear-gradient(160deg,#19150f,#0c0b09);
+  display:flex;align-items:center;justify-content:center;overflow:hidden;
+}
+.ph .mon2{position:absolute;width:88%;color:var(--gold);opacity:.07}
+.ph .kake{
+  position:relative;z-index:2;writing-mode:vertical-rl;text-orientation:mixed;
+  font-family:var(--mincho);font-size:clamp(16px,2.1vw,21px);
+  letter-spacing:.3em;line-height:2.3;color:var(--gold-lt);opacity:.92;
+  max-height:64%;text-shadow:0 2px 18px rgba(0,0,0,.6);
+}
+.ph .bar{position:absolute;left:11%;right:11%;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);opacity:.45}
+.ph .bar.t{top:9%}
+.ph .bar.b{bottom:9%}
+.ph::after{content:"";position:absolute;inset:12px;border:1px solid rgba(201,164,92,.12);pointer-events:none}
+
+/* ============================================================ floor */
+.floor{background:var(--bg2)}
+.floors{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+.fl{
+  position:relative;border:1px solid var(--line);background:linear-gradient(170deg,var(--panel),#0e0c0a);
+  padding:44px 38px 40px;overflow:hidden;transition:.35s;
+}
+.fl:hover{border-color:rgba(201,164,92,.42);transform:translateY(-4px)}
+.fl .no{
+  font-family:var(--mincho);font-size:64px;line-height:1;letter-spacing:.02em;
+  display:flex;align-items:baseline;gap:8px;margin-bottom:8px;
+}
+.fl .no small{font-size:17px;letter-spacing:.2em;color:var(--muted)}
+.fl h3{font-family:var(--mincho);font-size:24px;letter-spacing:.16em;font-weight:500;margin:18px 0 6px}
+.fl .sub{font-size:11px;letter-spacing:.28em;color:var(--gold);margin-bottom:22px}
+.fl p{color:var(--muted);font-size:14px;line-height:2.1}
+.fl ul{list-style:none;margin-top:24px;border-top:1px solid var(--line2);padding-top:20px}
+.fl li{display:flex;gap:12px;align-items:flex-start;font-size:13.5px;color:var(--muted);padding:7px 0}
+.fl li::before{content:"";width:4px;height:4px;background:var(--gold);transform:rotate(45deg);margin-top:11px;flex:none}
+/* 落款の見立て。角から見切れさせると葉が中途半端に切れて汚いので、内側に収める */
+.fl .deco{position:absolute;right:30px;top:36px;width:54px;color:var(--gold);opacity:.16;pointer-events:none}
+.fl.shu .sub{color:#c9635a}
+.fl.shu .no{color:var(--gold-lt)}
+
+/* ============================================================ system */
+.system{background:linear-gradient(180deg,var(--bg2),var(--bg))}
+.price{border:1px solid var(--line);background:linear-gradient(170deg,var(--panel),#0d0b0a)}
+.price .row{
+  display:flex;align-items:baseline;justify-content:space-between;gap:20px;
+  padding:22px 34px;border-bottom:1px solid var(--line2);
+}
+.price .row:last-child{border-bottom:none}
+.price .row .k{font-family:var(--mincho);font-size:16.5px;letter-spacing:.1em}
+.price .row .k small{display:block;font-family:var(--gothic);font-size:11.5px;color:var(--muted2);letter-spacing:.08em;margin-top:4px}
+.price .row .v{font-family:var(--mincho);font-size:22px;letter-spacing:.04em;color:var(--gold-lt);white-space:nowrap}
+.price .row .v small{font-size:12px;color:var(--muted);letter-spacing:.1em;margin-left:3px}
+.price .head{background:rgba(201,164,92,.06);padding:16px 34px;font-size:11px;letter-spacing:.32em;color:var(--gold)}
+.note{margin-top:26px;color:var(--muted2);font-size:12.5px;line-height:2}
+.note li{list-style:none;padding-left:16px;position:relative}
+.note li::before{content:"※";position:absolute;left:0;color:var(--muted2)}
+.first{margin-top:60px;display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.first .c{border:1px solid var(--line2);padding:30px 26px;background:rgba(255,255,255,.012)}
+.first .c .n{font-family:var(--mincho);font-size:13px;letter-spacing:.3em;color:var(--gold);margin-bottom:14px}
+.first .c h4{font-family:var(--mincho);font-size:18px;font-weight:500;letter-spacing:.08em;margin-bottom:10px}
+.first .c p{color:var(--muted);font-size:13.5px;line-height:2}
+
+/* ============================================================ 会員制の案内 */
+.member{
+  margin-top:54px;border:1px solid var(--line);position:relative;overflow:hidden;
+  background:linear-gradient(170deg,var(--panel),#0d0b0a);padding:44px 40px 40px;
+}
+.member h3{font-family:var(--mincho);font-size:22px;letter-spacing:.12em;font-weight:500;margin-bottom:18px}
+.member p{color:var(--muted);font-size:14.5px;line-height:2.1;max-width:640px}
+.member ul{list-style:none;margin-top:28px;display:grid;grid-template-columns:1fr 1fr;gap:8px 32px}
+.member li{display:flex;gap:12px;align-items:flex-start;font-size:13.8px;color:var(--muted)}
+.member li::before{content:"";width:4px;height:4px;background:var(--gold);transform:rotate(45deg);margin-top:11px;flex:none}
+.member .deco{position:absolute;right:30px;top:34px;width:52px;color:var(--gold);opacity:.14;pointer-events:none}
+
+/* ============================================================ もうひとつの愉しみ */
+.amuse{background:var(--bg2)}
+.amz{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.az{
+  border:1px solid var(--line2);background:linear-gradient(170deg,var(--panel),#0d0b0a);
+  padding:38px 30px 34px;position:relative;overflow:hidden;transition:.32s;
+  display:flex;flex-direction:column;
+}
+.az:hover{border-color:rgba(201,164,92,.36);transform:translateY(-4px)}
+.az .lb{font-size:10.5px;letter-spacing:.26em;color:var(--gold);margin-bottom:16px}
+.az h3{font-family:var(--mincho);font-size:20px;letter-spacing:.1em;font-weight:500;margin-bottom:14px;line-height:1.6;padding-right:56px}
+.az p{color:var(--muted);font-size:13.8px;line-height:2.05}
+.az ul{list-style:none;margin-top:16px}
+.az ul li{color:var(--muted2);font-size:12.5px;line-height:1.95;padding-left:13px;position:relative}
+.az ul li::before{content:"・";position:absolute;left:0;color:var(--gold);opacity:.7}
+.az .pr{margin-top:auto;padding-top:20px;border-top:1px solid var(--line2);font-family:var(--mincho);font-size:21px;color:var(--gold-lt);letter-spacing:.03em}
+.az .pr small{font-size:11.5px;color:var(--muted);font-family:var(--gothic);letter-spacing:.08em;margin-left:7px}
+.az .deco{position:absolute;right:24px;top:30px;width:44px;color:var(--gold);opacity:.13;pointer-events:none}
+
+/* ============================================================ access */
+.access{background:var(--bg)}
+.acc{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+.dl{border-top:1px solid var(--line)}
+.dl .r{display:grid;grid-template-columns:96px 1fr;gap:18px;padding:20px 0;border-bottom:1px solid var(--line2);align-items:start}
+.dl .r dt{font-size:11.5px;letter-spacing:.24em;color:var(--gold);padding-top:5px}
+.dl .r dd{font-size:14.5px;line-height:1.95}
+.dl .r dd small{display:block;color:var(--muted);font-size:12.5px;margin-top:6px;line-height:1.9}
+.dl a.telno{font-family:var(--mincho);font-size:27px;letter-spacing:.04em;color:var(--gold-lt);line-height:1.3}
+/* 簡易マップ（SVG） */
+.map{border:1px solid var(--line);background:linear-gradient(170deg,#100e0c,#0b0a09);padding:0;overflow:hidden;position:relative;min-height:300px}
+.map svg{display:block;width:100%;height:auto}
+.map .go{position:absolute;left:0;right:0;bottom:0;padding:16px;display:flex;justify-content:center;background:linear-gradient(transparent,rgba(8,7,6,.85) 40%)}
+
+/* ============================================================ recruit CTA */
+.reccta{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(700px 400px at 78% 30%, rgba(163,59,50,.16), transparent 62%),
+    linear-gradient(160deg,#14100d,#0b0a09);
+  border-top:1px solid var(--line);border-bottom:1px solid var(--line);
+}
+.reccta .rc-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:50px;align-items:center}
+.reccta h2{font-family:var(--mincho);font-size:clamp(26px,4.6vw,38px);letter-spacing:.12em;line-height:1.6;font-weight:500}
+.reccta p{color:var(--muted);margin-top:22px;font-size:14.5px;line-height:2.1}
+.reccta .acts{display:flex;flex-direction:column;gap:12px}
+.reccta .mon3{position:absolute;left:1.5%;top:50%;transform:translateY(-50%);width:190px;color:var(--gold);opacity:.055}
+
+/* ============================================================ footer */
+footer{background:#080706;border-top:1px solid var(--line2);padding:66px 0 40px;font-size:12.5px}
+.fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px;margin-bottom:44px}
+footer .brand{margin-bottom:20px}
+footer .fabout{color:var(--muted2);line-height:2.05;max-width:340px}
+footer h5{font-size:11px;letter-spacing:.28em;color:var(--gold);margin-bottom:18px}
+footer nav a{display:block;color:var(--muted);padding:6px 0;transition:.2s}
+footer nav a:hover{color:var(--gold-lt)}
+.fbot{border-top:1px solid var(--line2);padding-top:26px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;color:var(--muted2);font-size:11.5px}
+.warn{color:var(--muted2);font-size:11.5px;letter-spacing:.06em}
+
+/* ============================================================ 追従CTA（モバイル） */
+.dock{
+  position:fixed;left:0;right:0;bottom:0;z-index:45;display:none;
+  gap:1px;background:var(--line);border-top:1px solid var(--line);
+}
+.dock a{
+  flex:1;padding:15px 8px;text-align:center;font-size:12px;letter-spacing:.14em;
+  background:rgba(10,9,8,.97);backdrop-filter:blur(8px);color:var(--gold-lt);
+}
+.dock a.gold{background:linear-gradient(160deg,#d9bb70,#c09540);color:#17110a;font-weight:700}
+
+/* ============================================================ 出現アニメ
+   ⚠️状態クラスは .is-visible。汎用名(.in 等)にすると .reccta .in のような
+   レイアウト指定と衝突して、表示された瞬間に中身がグリッド化する事故が起きる。
+   ⚠️.js が付くのはスクリプトが動いた時だけ＝JSが死んでも本文は必ず見える。 */
+.js .rv{opacity:0;transform:translateY(26px);transition:opacity .9s cubic-bezier(.2,.7,.3,1),transform .9s cubic-bezier(.2,.7,.3,1)}
+.js .rv.is-visible{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  .js .rv{opacity:1;transform:none;transition:none}
+  .cue .bar{animation:none}
+  html{scroll-behavior:auto}
+}
+
+/* ============================================================ responsive */
+@media (max-width:920px){
+  .concept .grid,.acc,.reccta .rc-grid{grid-template-columns:1fr;gap:40px}
+  .amz{grid-template-columns:1fr}
+  .member ul{grid-template-columns:1fr}
+  .concept .ph{max-width:400px;margin:0 auto;order:-1}
+  .floors{grid-template-columns:1fr}
+  .first{grid-template-columns:1fr}
+  .fgrid{grid-template-columns:1fr;gap:34px}
+}
+@media (max-width:760px){
+  :root{--pad:20px}
+  body{font-size:14.5px}
+  section{padding:76px 0}
+  .menu{display:none}
+  .burger{display:flex}
+  .hero .tate{display:none}
+  .hero .mon{right:-18%;width:min(76vw,330px);height:auto;opacity:.05}
+  .hero-in{padding:112px var(--pad) 130px}
+  .hero .acts .btn{flex:1;min-width:0;padding:16px 14px;font-size:11.5px;letter-spacing:.12em}
+  .price .row{padding:18px 20px;flex-direction:column;align-items:flex-start;gap:6px}
+  .price .head{padding:14px 20px}
+  .fl{padding:34px 26px 32px}
+  .member{padding:34px 26px 30px}
+  .dock{display:flex}
+  footer{padding-bottom:96px}
+  .cue{display:none}
+}
+</style>
+</head>
+<body>
+
+<!-- ============ 葵紋（共通SVGシンボル） ============ -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <!-- 三つ葉葵（意匠）：葉柄が中心に集まり、葉脈を抜きで表現。fill-rule=evenodd で葉脈が穴になる -->
+  <symbol id="aoi" viewBox="0 0 100 100">
+    <g fill="currentColor" fill-rule="evenodd">
+      <path d="M50 50C49.2 48 49 47 48.8 46C42 40 33 38 27 32C19 24 21 11.5 31.5 9.6C40 8 47 15 50 24C53 15 60 8 68.5 9.6C79 11.5 81 24 73 32C67 38 58 40 51.2 46C51 47 50.8 48 50 50ZM49.6 44.5L50.4 44.5L50.25 27L49.75 27ZM49.2 41L49.9 40.2L38.5 30.5L37.8 31.6ZM49.2 36L49.9 35.3L41.5 24.5L40.7 25.3ZM50.8 41L50.1 40.2L61.5 30.5L62.2 31.6ZM50.8 36L50.1 35.3L58.5 24.5L59.3 25.3Z"/>
+      <path transform="rotate(120 50 50)" d="M50 50C49.2 48 49 47 48.8 46C42 40 33 38 27 32C19 24 21 11.5 31.5 9.6C40 8 47 15 50 24C53 15 60 8 68.5 9.6C79 11.5 81 24 73 32C67 38 58 40 51.2 46C51 47 50.8 48 50 50ZM49.6 44.5L50.4 44.5L50.25 27L49.75 27ZM49.2 41L49.9 40.2L38.5 30.5L37.8 31.6ZM49.2 36L49.9 35.3L41.5 24.5L40.7 25.3ZM50.8 41L50.1 40.2L61.5 30.5L62.2 31.6ZM50.8 36L50.1 35.3L58.5 24.5L59.3 25.3Z"/>
+      <path transform="rotate(240 50 50)" d="M50 50C49.2 48 49 47 48.8 46C42 40 33 38 27 32C19 24 21 11.5 31.5 9.6C40 8 47 15 50 24C53 15 60 8 68.5 9.6C79 11.5 81 24 73 32C67 38 58 40 51.2 46C51 47 50.8 48 50 50ZM49.6 44.5L50.4 44.5L50.25 27L49.75 27ZM49.2 41L49.9 40.2L38.5 30.5L37.8 31.6ZM49.2 36L49.9 35.3L41.5 24.5L40.7 25.3ZM50.8 41L50.1 40.2L61.5 30.5L62.2 31.6ZM50.8 36L50.1 35.3L58.5 24.5L59.3 25.3Z"/>
+    </g>
+  </symbol>
+  <symbol id="aoi-ring" viewBox="0 0 100 100">
+    <circle cx="50" cy="50" r="47" fill="none" stroke="currentColor" stroke-width="1.4"/>
+    <circle cx="50" cy="50" r="42" fill="none" stroke="currentColor" stroke-width=".6" opacity=".6"/>
+    <g fill="currentColor" fill-rule="evenodd" transform="translate(50 50) scale(.74) translate(-50 -50)">
+      <path d="M50 50C49.2 48 49 47 48.8 46C42 40 33 38 27 32C19 24 21 11.5 31.5 9.6C40 8 47 15 50 24C53 15 60 8 68.5 9.6C79 11.5 81 24 73 32C67 38 58 40 51.2 46C51 47 50.8 48 50 50ZM49.6 44.5L50.4 44.5L50.25 27L49.75 27ZM49.2 41L49.9 40.2L38.5 30.5L37.8 31.6ZM49.2 36L49.9 35.3L41.5 24.5L40.7 25.3ZM50.8 41L50.1 40.2L61.5 30.5L62.2 31.6ZM50.8 36L50.1 35.3L58.5 24.5L59.3 25.3Z"/>
+      <path transform="rotate(120 50 50)" d="M50 50C49.2 48 49 47 48.8 46C42 40 33 38 27 32C19 24 21 11.5 31.5 9.6C40 8 47 15 50 24C53 15 60 8 68.5 9.6C79 11.5 81 24 73 32C67 38 58 40 51.2 46C51 47 50.8 48 50 50ZM49.6 44.5L50.4 44.5L50.25 27L49.75 27ZM49.2 41L49.9 40.2L38.5 30.5L37.8 31.6ZM49.2 36L49.9 35.3L41.5 24.5L40.7 25.3ZM50.8 41L50.1 40.2L61.5 30.5L62.2 31.6ZM50.8 36L50.1 35.3L58.5 24.5L59.3 25.3Z"/>
+      <path transform="rotate(240 50 50)" d="M50 50C49.2 48 49 47 48.8 46C42 40 33 38 27 32C19 24 21 11.5 31.5 9.6C40 8 47 15 50 24C53 15 60 8 68.5 9.6C79 11.5 81 24 73 32C67 38 58 40 51.2 46C51 47 50.8 48 50 50ZM49.6 44.5L50.4 44.5L50.25 27L49.75 27ZM49.2 41L49.9 40.2L38.5 30.5L37.8 31.6ZM49.2 36L49.9 35.3L41.5 24.5L40.7 25.3ZM50.8 41L50.1 40.2L61.5 30.5L62.2 31.6ZM50.8 36L50.1 35.3L58.5 24.5L59.3 25.3Z"/>
+    </g>
+  </symbol>
+</svg>
+
+<!-- ============ header ============ -->
+<header id="hd">
+  <div class="wrap nav">
+    <a href="#top" class="brand" aria-label="ラウンジいえやす トップへ">
+      <svg><use href="#aoi-ring"/></svg>
+      <span class="nm">ラウンジいえやす<span class="en">LOUNGE IEYAS &middot; NISHIKI NAGOYA</span></span>
+    </a>
+    <nav class="menu">
+      <a href="#concept">当店について</a>
+      <a href="#floor">フロア</a>
+      <a href="#system">ご案内</a>
+      <a href="#amuse">愉しみ方</a>
+      <a href="#access">アクセス</a>
+      <a href="recruit.html" class="rec">求人</a>
+      <a href="tel:0522281554" class="tel mincho">052-228-1554</a>
+    </nav>
+    <button class="burger" id="bg" aria-label="メニューを開く" aria-expanded="false"><span></span></button>
+  </div>
+</header>
+
+<div class="drawer" id="dw">
+  <button class="close" id="cl" aria-label="閉じる">&times;</button>
+  <a href="#concept">当店について</a>
+  <a href="#floor">フロア</a>
+  <a href="#system">ご案内</a>
+  <a href="#amuse">愉しみ方</a>
+  <a href="#access">アクセス</a>
+  <a href="recruit.html" class="rec">求人情報</a>
+  <a href="tel:0522281554" class="mincho" style="color:var(--gold-lt)">052-228-1554</a>
+</div>
+
+<main id="top">
+
+<!-- ============ hero ============ -->
+<div class="hero">
+  <svg class="mon" aria-hidden="true"><use href="#aoi"/></svg>
+  <div class="vline" style="left:14%"></div>
+  <div class="vline" style="left:60%;opacity:.5"></div>
+  <div class="tate" aria-hidden="true">名古屋　錦三丁目</div>
+  <div class="wrap hero-in">
+    <p class="lead-t">名古屋・錦</p>
+    <h1><span class="kinpaku">いえやす</span><span class="en">LOUNGE&nbsp;&nbsp;IEYAS</span></h1>
+    <p class="copy">語らう夜に、<br>ふさわしい静けさを。</p>
+    <div class="meta">
+      <span><i></i>錦三丁目 サンロード錦ビル 2F・5F</span>
+      <span><i></i>接待・商談・会食</span>
+      <span><i></i>カラオケ／貸切 対応</span>
+    </div>
+    <div class="acts">
+      <a href="#" class="btn solid" data-line><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.5 2 2 5.7 2 10.2c0 4 3.6 7.4 8.4 8.1.3.07.8.2.9.5.1.3.07.7.03 1l-.14.9c-.04.26-.2 1.04.9.57 1.1-.47 6-3.5 8.2-6C21.7 13.6 22 12 22 10.2 22 5.7 17.5 2 12 2z"/></svg>LINEでご予約</a>
+      <a href="tel:0522281554" class="btn">お電話でご予約</a>
+    </div>
+  </div>
+  <div class="cue">SCROLL<div class="bar"></div></div>
+</div>
+
+<!-- ============ 2周年バー（時限的。不要になったらこの section ごと削除） ============ -->
+<section class="anniv">
+  <div class="anniv-row">
+    <svg class="aoi" style="width:20px;height:20px" aria-hidden="true"><use href="#aoi"/></svg>
+    <span class="n mincho kinpaku">おかげさまで二周年</span>
+    <span class="t">7月31日まで、ご同伴料を無料に。ご来店ごとにお引きいただけるクジと、新規ご入会の年会費無料も。<br>かしこまらず、いつも通りお立ち寄りください。</span>
+  </div>
+</section>
+
+<!-- ============ concept ============ -->
+<section class="concept" id="concept">
+  <div class="wrap">
+    <div class="grid">
+      <div class="txt rv">
+        <div class="sec-head" style="margin-bottom:34px">
+          <span class="eyebrow">CONCEPT</span>
+          <h2>もてなしは、<br>静けさから始まる。</h2>
+        </div>
+        <p class="big">大切な話ほど、<br>声を張らずに済む席で。</p>
+        <p>錦の夜に店は数あれど、「落ち着いて話せること」を一番に置いた店は、そう多くありません。ラウンジいえやすは、お客様がその夜に何をなさりたいのかで、二つのフロアを使い分けていただく店です。</p>
+        <p>静かに向き合う二階。賑わいを共にする五階。同じ建物の中に、まったく性格の違う時間をご用意しております。接待の後半で場を変える、そんな贅沢な使い方も。</p>
+        <p>当店は会員制です。会員様のご紹介、またはお連れ様としてお越しいただいた方に、ご入会をご案内しております。まずは公式LINEよりご相談ください。</p>
+      </div>
+      <div class="ph rv" aria-hidden="true">
+        <!-- ★写真が用意できたら、この .ph ごと <img src="..." alt="店内"> に置き換え -->
+        <span class="bar t"></span>
+        <svg class="mon2"><use href="#aoi"/></svg>
+        <p class="kake">一献の席に、<br>ふさわしい静けさを。</p>
+        <span class="bar b"></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ floor ============ -->
+<section class="floor" id="floor">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="eyebrow">FLOOR</span>
+      <h2>二階と五階、<br>夜の性格が違います。</h2>
+      <p>同じビルの中に、静と動。ご用途に合わせてお選びください。ご予約時にお申し付けいただければ、そのままご案内いたします。</p>
+    </div>
+    <div class="floors">
+      <div class="fl rv">
+        <svg class="deco" aria-hidden="true"><use href="#aoi"/></svg>
+        <div class="no mincho kinpaku">2<small>F</small></div>
+        <div class="sub">QUIET &middot; 接待・商談</div>
+        <h3>静かに、語らう階</h3>
+        <p>カラオケを置いていないフロアです。音が主役にならないぶん、会話がそのまま届きます。接待や商談、大切なお客様とのお時間に。</p>
+        <ul>
+          <li>カラオケなし。BGMは控えめに</li>
+          <li>ボックス席・カウンター席</li>
+          <li>お連れ様とのご会食・顔合わせに</li>
+        </ul>
+      </div>
+      <div class="fl shu rv">
+        <svg class="deco" aria-hidden="true"><use href="#aoi"/></svg>
+        <div class="no mincho kinpaku">5<small>F</small></div>
+        <div class="sub">LIVELY &middot; カラオケ・貸切</div>
+        <h3>賑わいを、囲む階</h3>
+        <p>カラオケを備えたフロアです。二次会や打ち上げ、記念日など、賑やかに過ごしたい夜に。人数によっては貸切も承ります。</p>
+        <ul>
+          <li>カラオケ完備</li>
+          <li>貸切のご相談を承ります</li>
+          <li>日曜はスナック営業<!-- ★要確認：日曜の営業形態・時間 --></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ system ============ -->
+<section class="system" id="system">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="eyebrow">SYSTEM</span>
+      <h2>会員制です。<br>そのぶん、明朗に。</h2>
+      <p>ラウンジいえやすは会員制です。どなたでもというわけには参りませんが、そのぶん、お代のことも仕組みのことも隠しません。「気づいたら高くなっていた」という夜には、いたしません。</p>
+    </div>
+
+    <div class="price rv">
+      <div class="head">ご利用料金</div>
+      <div class="row"><div class="k">席料<small>お一人様　※混雑時は2時間制</small></div><div class="v">¥13,000</div></div>
+      <div class="row"><div class="k">年会費<small>ご入会時／以降1年ごとに更新</small></div><div class="v">¥10,000</div></div>
+      <!-- ★要確認：ご指名料・ご同伴料・延長料・お飲み物が確定したら、上と同じ形式で行を足す -->
+    </div>
+    <ul class="note rv">
+      <li>上記のほか、お飲み物代を頂戴いたします。ご指名・ご同伴の料金はお問い合わせください。</li>
+      <li>お客様にお伺いせずに、お飲み物をお開けすることはございません。<!-- ★要確認：この約束で間違いないか --></li>
+      <li>延長は、必ずこちらからお伺いしたうえで承ります。<!-- ★要確認：同上 --></li>
+      <li>20歳未満の方のご入店はお断りしております。</li>
+      <li>料金・システムは変更となる場合がございます。最新のご案内は公式LINEにて。</li>
+    </ul>
+
+    <!-- 会員制の説明。ここが「一見さんお断り」を角を立てずに伝える場所 -->
+    <div class="member rv">
+      <svg class="deco" aria-hidden="true"><use href="#aoi"/></svg>
+      <h3>ご入会について</h3>
+      <p>会員様のご紹介、または会員様のお連れ様としてお越しいただいた方に、ご入会をご案内しております。ご予約・ご入会は公式LINEにて承ります。恐れ入りますが、ご予約のないご来店はお受けできない場合がございます。</p>
+      <ul>
+        <li>会員様とお連れ様に、ウェルカムドリンクを一杯</li>
+        <li>お誕生月に、バースデーサービスをご用意</li>
+        <li>ご来店ごとに、来店ポイントを進呈</li>
+        <li>会員様限定のご案内・キャンペーン</li>
+      </ul>
+    </div>
+
+    <div class="first">
+      <div class="c rv">
+        <div class="n mincho">其の一</div>
+        <h4>公式LINEでご予約</h4>
+        <p>ご人数・お時間・ご希望のフロアをお送りください。お席の空き状況をその場でお返しいたします。お電話でも承ります。</p>
+      </div>
+      <div class="c rv">
+        <div class="n mincho">其の二</div>
+        <h4>ビル1階でお名前を</h4>
+        <p>サンロード錦ビルへお越しください。2階・5階へエレベーターでご案内いたします。</p>
+      </div>
+      <div class="c rv">
+        <div class="n mincho">其の三</div>
+        <h4>ごゆっくりと</h4>
+        <p>延長・フロアの移動・お車のご手配など、その場でお申し付けください。お会計は24時までにお持ちいたします。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ もうひとつの愉しみ ============ -->
+<section class="amuse" id="amuse">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="eyebrow">ANOTHER</span>
+      <h2>もうひとつの、<br>愉しみ方。</h2>
+      <p>通常のご来店のほかにも、会員様にお使いいただいている過ごし方がございます。いずれも公式LINEよりご相談ください。</p>
+    </div>
+    <div class="amz">
+      <div class="az rv">
+        <svg class="deco" aria-hidden="true"><use href="#aoi"/></svg>
+        <div class="lb">CHARTER &middot; 5F</div>
+        <h3>五階まるごと、<br>貸切で。</h3>
+        <p>カラオケのある5階を貸切でお使いいただけます。二次会、打ち上げ、コンペの後の一席に。二部制でご案内しております。</p>
+        <ul>
+          <li>1部 20:00〜／2部 22:30〜<!-- ★要確認：各部の終了時刻。通常の完全退店24:15との整合 --></li>
+          <li>6名様以上は、人数分の席料を頂戴します</li>
+        </ul>
+        <div class="pr">¥100,000<small>1〜5名様</small></div>
+      </div>
+
+      <div class="az rv">
+        <svg class="deco" aria-hidden="true"><use href="#aoi"/></svg>
+        <div class="lb">GOLF SIMULATOR</div>
+        <h3>打ってから、<br>飲みにいく。</h3>
+        <p>GOLFZON TWOVISION を備えたゴルフシミュレーターを、貸切でご利用いただけます。ラウンジへお越しになる前の一杯と一緒に、コンペや同伴の企画にも。</p>
+        <ul>
+          <li>6名様程度まで／左打ちにも対応</li>
+          <li>貸しクラブをご用意しています</li>
+          <li>飲み放題・お飲み物のお持ち込み可</li>
+          <li>キャストの同席 お一人様 ¥3,000</li>
+        </ul>
+        <div class="pr">¥20,000<small>3時間・貸切</small></div>
+      </div>
+
+      <div class="az rv">
+        <svg class="deco" aria-hidden="true"><use href="#aoi"/></svg>
+        <div class="lb">SUNDAY &middot; 5F</div>
+        <h3>日曜は、<br>スナックとして。</h3>
+        <p>日曜日は5階をスナック形式で営業しております。普段より肩の力を抜いて、気軽にお立ち寄りいただける夜です。</p>
+        <ul>
+          <li>割りもの込みの明朗会計</li>
+          <li>通常営業とはキャスト体制・お時間が異なります<!-- ★要確認：日曜の営業時間 --></li>
+        </ul>
+        <div class="pr">¥10,000<small>税込・割りもの込み</small></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ access ============ -->
+<section class="access" id="access">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="eyebrow">ACCESS</span>
+      <h2>アクセス</h2>
+    </div>
+    <div class="acc">
+      <div class="rv">
+        <dl class="dl">
+          <div class="r"><dt>店名</dt><dd>ラウンジいえやす<small>LOUNGE IEYAS</small></dd></div>
+          <div class="r"><dt>住所</dt><dd>〒460-0003<br>愛知県名古屋市中区錦3-9-15<br>サンロード錦ビル 2F・5F</dd></div>
+          <div class="r"><dt>電話</dt><dd><a href="tel:0522281554" class="telno">052-228-1554</a></dd></div>
+          <div class="r"><dt>営業時間</dt><dd>20:00 〜 24:00<small>お会計は24時までにお持ちし、24時15分をもってご退店となります</small></dd></div>
+          <div class="r"><dt>日曜日</dt><dd>5階にてスナック営業<small>通常営業とはお時間・料金が異なります<!-- ★要確認：日曜の営業時間と定休日の有無 --></small></dd></div>
+          <div class="r"><dt>最寄り</dt><dd>地下鉄「栄」駅より徒歩5分<small>錦通と伏見通の交差点付近<!-- ★要確認：出口番号・徒歩分数 --></small></dd></div>
+        </dl>
+      </div>
+      <div class="map rv">
+        <!-- 簡易マップ（写真・外部地図なしで場所の感じを伝える図） -->
+        <svg viewBox="0 0 420 340" role="img" aria-label="ラウンジいえやす 周辺の簡易地図">
+          <rect width="420" height="340" fill="#0d0b0a"/>
+          <!-- 道路 -->
+          <rect x="0" y="150" width="420" height="34" fill="#171410"/>
+          <rect x="236" y="0" width="30" height="340" fill="#171410"/>
+          <rect x="0" y="252" width="420" height="18" fill="#141210"/>
+          <rect x="96" y="0" width="16" height="340" fill="#141210"/>
+          <!-- 道路のセンターライン -->
+          <line x1="0" y1="167" x2="420" y2="167" stroke="#c9a45c" stroke-width=".8" stroke-dasharray="9 11" opacity=".35"/>
+          <line x1="251" y1="0" x2="251" y2="340" stroke="#c9a45c" stroke-width=".8" stroke-dasharray="9 11" opacity=".2"/>
+          <!-- 道路名 -->
+          <text x="14" y="143" fill="#8a8177" font-size="11" letter-spacing="1.6">錦通</text>
+          <text x="272" y="26" fill="#8a8177" font-size="11" letter-spacing="1.6">伏見通</text>
+          <text x="118" y="246" fill="#6b645b" font-size="10" letter-spacing="1.4">錦三丁目</text>
+          <!-- 店 -->
+          <g>
+            <rect x="140" y="186" width="76" height="52" fill="#1d1813" stroke="#c9a45c" stroke-width="1.2"/>
+            <text x="178" y="207" fill="#e6d2a8" font-size="11" text-anchor="middle" letter-spacing="1" font-family="serif">いえやす</text>
+            <text x="178" y="224" fill="#9c9488" font-size="8.5" text-anchor="middle" letter-spacing="1.2">2F / 5F</text>
+            <circle cx="178" cy="212" r="44" fill="none" stroke="#c9a45c" stroke-width=".6" opacity=".3"/>
+            <circle cx="178" cy="212" r="60" fill="none" stroke="#c9a45c" stroke-width=".5" opacity=".14"/>
+          </g>
+          <!-- 栄駅方向 -->
+          <g opacity=".9">
+            <rect x="344" y="196" width="60" height="34" fill="#141210" stroke="#3a342c" stroke-width="1"/>
+            <text x="374" y="217" fill="#8a8177" font-size="10.5" text-anchor="middle" letter-spacing="1.2">栄駅</text>
+            <line x1="228" y1="213" x2="336" y2="213" stroke="#c9a45c" stroke-width=".9" stroke-dasharray="4 5" opacity=".55"/>
+            <text x="282" y="205" fill="#c9a45c" font-size="9" text-anchor="middle" letter-spacing="1">徒歩5分</text>
+          </g>
+          <!-- 方位 -->
+          <g transform="translate(386,52)" opacity=".55">
+            <path d="M0 -20 L6 6 L0 1 L-6 6 Z" fill="#c9a45c"/>
+            <text x="0" y="22" fill="#8a8177" font-size="9" text-anchor="middle">N</text>
+          </g>
+        </svg>
+        <div class="go">
+          <!-- ★要確認：正式なGoogleマップのURLに差し替え推奨 -->
+          <a class="btn" style="padding:12px 24px;font-size:11.5px" target="_blank" rel="noopener"
+             href="https://www.google.com/maps/search/?api=1&query=%E6%84%9B%E7%9F%A5%E7%9C%8C%E5%90%8D%E5%8F%A4%E5%B1%8B%E5%B8%82%E4%B8%AD%E5%8C%BA%E9%8C%A63-9-15+%E3%82%B5%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89%E9%8C%A6%E3%83%93%E3%83%AB">
+            Googleマップで開く
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ recruit CTA ============ -->
+<section class="reccta">
+  <svg class="mon3" aria-hidden="true"><use href="#aoi"/></svg>
+  <div class="wrap rc-grid">
+    <div class="rv">
+      <span class="eyebrow">RECRUIT</span>
+      <h2 style="margin-top:16px">一緒に働く方を、<br>探しております。</h2>
+      <p>未経験の方も、掛け持ちの方も歓迎しております。体験入店だけでも構いません。まずは雰囲気を見にいらしてください。ご質問はLINEで承ります。</p>
+    </div>
+    <div class="acts rv">
+      <a href="recruit.html" class="btn solid" style="padding:18px 30px">求人情報を見る</a>
+      <a href="recruit.html#entry" class="btn">LINEで質問する</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ footer ============ -->
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <div class="brand">
+          <svg style="width:30px;height:30px;color:var(--gold)"><use href="#aoi-ring"/></svg>
+          <span class="nm mincho" style="font-size:19px;letter-spacing:.18em">ラウンジいえやす<span class="en" style="display:block;font-family:var(--gothic);font-size:8.5px;letter-spacing:.34em;color:var(--muted2);margin-top:3px">LOUNGE IEYAS</span></span>
+        </div>
+        <p class="fabout">愛知県名古屋市中区錦3-9-15 サンロード錦ビル 2F・5F<br>TEL 052-228-1554<br>運営：有限会社アンカースポット</p>
+      </div>
+      <div>
+        <h5>MENU</h5>
+        <nav>
+          <a href="#concept">当店について</a>
+          <a href="#floor">フロア</a>
+          <a href="#system">ご案内</a>
+          <a href="#amuse">貸切・ゴルフ・日曜</a>
+          <a href="#access">アクセス</a>
+        </nav>
+      </div>
+      <div>
+        <h5>RECRUIT</h5>
+        <nav>
+          <a href="recruit.html">キャスト募集</a>
+          <a href="recruit.html#faq">よくあるご質問</a>
+          <a href="recruit.html#entry">LINEで応募</a>
+        </nav>
+      </div>
+    </div>
+    <div class="fbot">
+      <span>&copy; ラウンジいえやす / 有限会社アンカースポット</span>
+      <span class="warn">20歳未満の方のご入店はお断りしております</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ============ モバイル追従CTA ============ -->
+<div class="dock">
+  <a href="#" class="gold" data-line>LINE予約</a>
+  <a href="tel:0522281554">電話</a>
+  <a href="recruit.html">求人</a>
+</div>
+
+<!-- 構造化データ（Googleの店舗情報用） -->
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"NightClub",
+  "name":"ラウンジいえやす",
+  "alternateName":"LOUNGE IEYAS",
+  "telephone":"+81-52-228-1554",
+  "address":{
+    "@type":"PostalAddress",
+    "streetAddress":"錦3-9-15 サンロード錦ビル 2F・5F",
+    "addressLocality":"名古屋市中区",
+    "addressRegion":"愛知県",
+    "postalCode":"460-0003",
+    "addressCountry":"JP"
+  },
+  "openingHours":"Mo-Su 20:00-24:00",
+  "priceRange":"¥¥¥",
+  "parentOrganization":{"@type":"Organization","name":"有限会社アンカースポット"}
+}
+</script>
+
+<script>
+(function(){
+  'use strict';
+
+  /* ============================================================
+     ★このページのLINEボタンの行き先★
+     【お客様向け＝ご予約・ご入会】のアカウント。
+     ⚠️求人の採用アカウント( https://lin.ee/51xHYTS )とは別回線。取り違えないこと。
+     ⚠️これは「WEB用お試し予約アカウント」（2026-07-20 ボス支給）。
+        本運用のアカウントが別に決まったら、この1行を差し替える。
+     ============================================================ */
+  var LINE_URL = 'https://lin.ee/51SON6C';   // ラウンジいえやす WEB用 予約アカウント
+
+  var lineEls = document.querySelectorAll('[data-line]');
+  if(LINE_URL){
+    [].forEach.call(lineEls, function(a){
+      a.setAttribute('href', LINE_URL);
+      a.setAttribute('target', '_blank');
+      a.setAttribute('rel', 'noopener');
+    });
+  }else{
+    [].forEach.call(lineEls, function(a){
+      a.addEventListener('click', function(e){
+        e.preventDefault();
+        alert('公式LINEのご用意ができるまで、お電話にて承っております。\n052-228-1554');
+      });
+    });
+  }
+
+  // ヘッダーの背景切替
+  var hd = document.getElementById('hd');
+  var onScroll = function(){ hd.classList.toggle('on', window.scrollY > 40); };
+  onScroll();
+  window.addEventListener('scroll', onScroll, {passive:true});
+
+  // ドロワー
+  var dw = document.getElementById('dw'), bg = document.getElementById('bg'), cl = document.getElementById('cl');
+  var setDrawer = function(open){
+    dw.classList.toggle('open', open);
+    bg.setAttribute('aria-expanded', open ? 'true' : 'false');
+    document.body.style.overflow = open ? 'hidden' : '';
+  };
+  bg.addEventListener('click', function(){ setDrawer(!dw.classList.contains('open')); });
+  cl.addEventListener('click', function(){ setDrawer(false); });
+  dw.addEventListener('click', function(e){ if(e.target.tagName === 'A') setDrawer(false); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') setDrawer(false); });
+
+  // スクロール出現
+  var items = document.querySelectorAll('.rv');
+  if(!('IntersectionObserver' in window)){
+    items.forEach(function(el){ el.classList.add('is-visible'); });
+    return;
+  }
+  var ioFired = false;
+  var io = new IntersectionObserver(function(entries){
+    ioFired = true;   // observe直後に必ず一度呼ばれる＝IOが生きている証拠
+    entries.forEach(function(en){
+      if(en.isIntersecting){ en.target.classList.add('is-visible'); io.unobserve(en.target); }
+    });
+  }, {rootMargin:'0px 0px -12% 0px', threshold:.06});
+  items.forEach(function(el, i){
+    el.style.transitionDelay = (Math.min(i,3) * 90) + 'ms';
+    io.observe(el);
+  });
+
+  // 保険：IntersectionObserver が完全に死んでいる環境では本文が透明のまま残る。
+  // ⚠️判定は「.is-visible が0件」ではなく「コールバックが一度も呼ばれていない」。
+  //   前者だと、最上部で1.8秒止まっているだけの正常な閲覧でも発動して演出が死ぬ。
+  setTimeout(function(){
+    if(!ioFired){ items.forEach(function(el){ el.classList.add('is-visible'); }); }
+  }, 1800);
+})();
+</script>
+</body>
+</html>
