@@ -154,6 +154,16 @@ header.on{background:rgba(9,8,7,.9);backdrop-filter:blur(14px);border-bottom-col
 .formula i{color:var(--gold);font-style:normal;font-size:.8em}
 .formula b{font-weight:500;color:var(--gold-lt)}
 
+/* 計算例（「率が上がる」を数字で見せる） */
+.rei{margin-top:26px;border:1px solid var(--line);background:rgba(201,164,92,.05);padding:32px 34px}
+.rei .lb{font-size:10.5px;letter-spacing:.26em;color:var(--gold);margin-bottom:16px}
+.rei p{font-size:14.5px;line-height:2.1;color:var(--muted)}
+.rei p b{color:var(--text);font-weight:600}
+.rei .calc{font-family:var(--mincho);font-size:clamp(16px,2.5vw,21px);letter-spacing:.04em;color:var(--text);margin:16px 0;line-height:2}
+.rei .calc b{color:var(--gold-lt);font-weight:500}
+.rei .tot{margin-top:16px;padding-top:18px;border-top:1px solid var(--line2);font-size:14px}
+.rei .tot b{font-family:var(--mincho);font-size:21px;color:var(--gold-lt);letter-spacing:.03em}
+
 /* 条件テーブル */
 .spec{background:linear-gradient(180deg,var(--bg2),var(--bg))}
 .dl{border-top:1px solid var(--line)}
@@ -336,8 +346,8 @@ footer nav a:hover{color:var(--gold-lt)}
     </div>
     <div class="c">
       <div class="lb">バック</div>
-      <div class="v mincho kinpaku">最大20<small>％</small></div>
-      <div class="nt">1時間目から発生します</div>
+      <div class="v mincho kinpaku">10<small>〜</small>20<small>％</small></div>
+      <div class="nt">売上に応じて率が上がります</div>
     </div>
     <div class="c">
       <div class="lb">お給料</div>
@@ -414,7 +424,7 @@ footer nav a:hover{color:var(--gold-lt)}
     <div class="sec-head rv">
       <span class="eyebrow">SALARY</span>
       <h2>頑張った分は、<br>きちんと数字で返します。</h2>
-      <p>お給料は「時間給」と「バック」の2本立てです。バックの率は固定ではなく、成績に応じて3段階で上がっていきます。売れば売るほど率そのものが上がる仕組みなので、頑張りが二重に効きます。</p>
+      <p>お給料は「時間給」と「バック」の2本立てです。バックの率は固定ではなく、ご担当の売上が時間給の何倍になったかで <b style="color:var(--text)">10％ → 15％ → 20％</b> と上がります。しかも率が上がったときは売上の全体にその率がかかるので、頑張りが二重に効きます。</p>
     </div>
 
     <div class="formula rv">
@@ -424,24 +434,31 @@ footer nav a:hover{color:var(--gold-lt)}
     <div class="steps rv" style="margin-top:30px">
       <div class="s">
         <div class="lv">STEP 1</div>
-        <div class="r">標準<em>の率</em></div>
-        <p>まずはここから。慣れるまでは時間給が中心になります。</p>
+        <div class="r">10<em>％</em></div>
+        <p>ご担当の売上が、時間給の2倍まで。<br>ここが下限で、これより下はありません。</p>
       </div>
       <div class="s">
         <div class="lv">STEP 2</div>
-        <div class="r">＋<em>1段階</em></div>
-        <p>ご指名やご同伴がついてくると、率そのものが上がります。</p>
+        <div class="r">15<em>％</em></div>
+        <p>ご担当の売上が、時間給の<br>2倍を超えたら。</p>
       </div>
       <div class="s top">
         <div class="lv">STEP 3</div>
-        <div class="r">最上位<em>の率</em></div>
-        <p>お客様がついた方の率。同じ売上でも、受け取る額が変わります。</p>
+        <div class="r">20<em>％</em></div>
+        <p>ご担当の売上が、時間給の<br>3倍を超えたら。</p>
       </div>
     </div>
+    <div class="rei rv">
+      <div class="lb">たとえば</div>
+      <p>その月の時間給が <b>80,000円</b>、ご担当のお客様の売上が <b>200,000円</b> だった場合</p>
+      <p class="calc">200,000 ÷ 80,000 ＝ <b>2.5倍</b> &nbsp;→&nbsp; 率は <b>15％</b> &nbsp;→&nbsp; バック <b>30,000円</b></p>
+      <p class="tot">お給料は 80,000 ＋ 30,000 ＝ <b>110,000円</b></p>
+    </div>
+
     <ul style="margin-top:26px;color:var(--muted2);font-size:12.5px;line-height:2;list-style:none">
-      <li>※ 具体的な率・金額は面接またはLINEにてご説明いたします。</li>
-      <li>※ バックは、売上が時間給の2倍に届かない日でも発生します。1時間目から付きます。</li>
-      <li>※ このほか、お誕生日月のバック優遇、ご紹介いただいた際の紹介料、入店祝い金があります。</li>
+      <li>※ <b style="color:var(--muted)">率が上がったときは、売上の全体にその率がかかります。</b>超えたぶんだけ、ではありません。</li>
+      <li>※ 売上が少ない月でも、率が0％になることはありません。下限が10％です。</li>
+      <li>※ このほか、お誕生日月のバック優遇（率が上がります）、ご紹介の紹介料、入店祝い金があります。</li>
       <li>※ お給料からは所得税（源泉徴収）を差し引かせていただきます。</li>
     </ul>
   </div>
@@ -491,8 +508,8 @@ footer nav a:hover{color:var(--gold-lt)}
       </div>
       <div class="t rv">
         <div class="hm">22:00</div>
-        <h4>お席の移動・休憩</h4>
-        <p>お店が混んでくる時間帯。お席の移動は黒服が指示します。合間に休憩も取れます。</p>
+        <h4>お席の移動</h4>
+        <p>お店が混んでくる時間帯。どのお席に入るかは黒服が指示します。慣れるまでは、言われたとおりに動けば大丈夫です。</p>
       </div>
       <div class="t rv">
         <div class="hm">24:00</div>
@@ -529,8 +546,8 @@ footer nav a:hover{color:var(--gold-lt)}
         <div class="a">いいえ。当店は「店内で楽しんでいただく」お店です。付き合っている・彼女である、といった思わせ方をしないよう、お店として方針を決めています。個人的な連絡先の交換も、無理に求められることはありません。困ったときは黒服にそのまま言ってください。</div>
       </details>
       <details class="q">
-        <summary>売上が少ない日でも、バックはつきますか？</summary>
-        <div class="a">つきます。当店のバックは、売上が時間給の2倍に届かない日でも発生します（以前は0％でしたが、変更しました）。そこから売上に応じて率が上がっていく仕組みです。詳しい数字は面接またはLINEでご説明します。</div>
+        <summary>売上が少ない月でも、バックはつきますか？</summary>
+        <div class="a">つきます。率が0％になることはありません。ご担当の売上の10％が下限で、そこから15％・20％と上がっていきます（以前は下限が0％でしたが、変更しました）。しかも率が上がったときは、超えたぶんだけでなく<b>売上の全体</b>にその率がかかります。</div>
       </details>
       <details class="q">
         <summary>週1回だけ、短時間の勤務でも可能ですか？</summary>
